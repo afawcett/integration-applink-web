@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Campaign",
+        "referenceId": "Campaign_GlobalLaunch"
+      },
+      "Name": "Global Sneaker Launch",
+      "Type": "Influencer Marketing",
+      "Status": "Planned",
+      "StartDate": "2025-01-15",
+      "EndDate": "2025-03-31",
+      "BudgetedCost": 45000,
+      "ExpectedRevenue": 150000,
+      "Description": "Worldwide launch campaign targeting lifestyle influencers to amplify new sneaker line."
+    },
+    {
+      "attributes": {
+        "type": "Campaign",
+        "referenceId": "Campaign_HealthTechSummit"
+      },
+      "Name": "HealthTech Summit Coverage",
+      "Type": "Event",
+      "Status": "In Progress",
+      "StartDate": "2025-02-20",
+      "EndDate": "2025-04-05",
+      "BudgetedCost": 32000,
+      "ExpectedRevenue": 98000,
+      "Description": "Invite-only summit campaign engaging healthcare tech influencers for on-site coverage."
+    },
+    {
+      "attributes": {
+        "type": "Campaign",
+        "referenceId": "Campaign_LocalStories"
+      },
+      "Name": "Local Stories Spotlight",
+      "Type": "Content",
+      "Status": "Proposed",
+      "StartDate": "2025-03-10",
+      "EndDate": "2025-06-30",
+      "BudgetedCost": 18000,
+      "ExpectedRevenue": 60000,
+      "Description": "Regional campaign pairing micro-influencers with community stories to drive organic engagement."
+    }
+  ]
+}
+
+

@@ -1,0 +1,59 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "CampaignMember",
+        "referenceId": "CampaignMember_GlobalLaunch_Axia"
+      },
+      "CampaignId": "@Campaign_GlobalLaunch",
+      "ContactId": "@Contact_AxiaNeon",
+      "Status": "Invited"
+    },
+    {
+      "attributes": {
+        "type": "CampaignMember",
+        "referenceId": "CampaignMember_GlobalLaunch_Calyx"
+      },
+      "CampaignId": "@Campaign_GlobalLaunch",
+      "ContactId": "@Contact_CalyxCipher",
+      "Status": "Confirmed"
+    },
+    {
+      "attributes": {
+        "type": "CampaignMember",
+        "referenceId": "CampaignMember_HealthTech_Calyx"
+      },
+      "CampaignId": "@Campaign_HealthTechSummit",
+      "ContactId": "@Contact_CalyxCipher",
+      "Status": "Invited"
+    },
+    {
+      "attributes": {
+        "type": "CampaignMember",
+        "referenceId": "CampaignMember_HealthTech_Sera"
+      },
+      "CampaignId": "@Campaign_HealthTechSummit",
+      "ContactId": "@Contact_SeraQuill",
+      "Status": "Pending Brief"
+    },
+    {
+      "attributes": {
+        "type": "CampaignMember",
+        "referenceId": "CampaignMember_LocalStories_Zephra"
+      },
+      "CampaignId": "@Campaign_LocalStories",
+      "ContactId": "@Contact_ZephraLumen",
+      "Status": "Invited"
+    },
+    {
+      "attributes": {
+        "type": "CampaignMember",
+        "referenceId": "CampaignMember_LocalStories_Axia"
+      },
+      "CampaignId": "@Campaign_LocalStories",
+      "ContactId": "@Contact_AxiaNeon",
+      "Status": "Considering"
+    }
+  ]
+}
+

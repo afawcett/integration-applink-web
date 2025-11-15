@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Contact_AxiaNeon"
+      },
+      "FirstName": "Axia",
+      "LastName": "Neon",
+      "Email": "axia.neon@demo.example",
+      "Title": "Lifestyle Synth Curator",
+      "Phone": "+1-415-555-0190",
+      "MailingCity": "San Francisco",
+      "MailingState": "CA",
+      "MailingCountry": "USA"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Contact_CalyxCipher"
+      },
+      "FirstName": "Calyx",
+      "LastName": "Cipher",
+      "Email": "calyx.cipher@demo.example",
+      "Title": "Tech Futures Analyst",
+      "Phone": "+1-206-555-0260",
+      "MailingCity": "Seattle",
+      "MailingState": "WA",
+      "MailingCountry": "USA"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Contact_SeraQuill"
+      },
+      "FirstName": "Sera",
+      "LastName": "Quill",
+      "Email": "sera.quill@demo.example",
+      "Title": "Wellness Signal Architect",
+      "Phone": "+1-917-555-0340",
+      "MailingCity": "New York",
+      "MailingState": "NY",
+      "MailingCountry": "USA"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Contact_ZephraLumen"
+      },
+      "FirstName": "Zephra",
+      "LastName": "Lumen",
+      "Email": "zephra.lumen@demo.example",
+      "Title": "Community Story Aggregator",
+      "Phone": "+1-305-555-0420",
+      "MailingCity": "Miami",
+      "MailingState": "FL",
+      "MailingCountry": "USA"
+    }
+  ]
+}
+
+

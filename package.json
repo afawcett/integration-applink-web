@@ -1,0 +1,33 @@
+{
+  "name": "influencer-portal-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Heroku AppLink influencer portal sample combining a React frontend with an Express backend.",
+  "scripts": {
+    "dev": "concurrently --names \"SERVER,CLIENT\" -c \"cyan.bold,magenta.bold\" \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "nodemon --env-file .env src-server/index.js",
+    "server:start": "node src-server/index.js",
+    "client:dev": "vite",
+    "client:build": "vite build",
+    "client:preview": "vite preview",
+    "build": "npm run client:build",
+    "start": "npm run server:start",
+    "heroku-postbuild": "npm run build"
+  },
+  "dependencies": {
+    "@heroku/applink": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "nodemon": "^3.1.7",
+    "vite": "^5.4.11"
+  }
+}
+

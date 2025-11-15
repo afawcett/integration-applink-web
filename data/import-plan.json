@@ -1,0 +1,28 @@
+[
+  {
+    "sobject": "Campaign",
+    "saveRefs": true,
+    "resolveRefs": false,
+    "files": [
+      "campaigns.json"
+    ]
+  },
+  {
+    "sobject": "Contact",
+    "saveRefs": true,
+    "resolveRefs": false,
+    "files": [
+      "contacts.json"
+    ]
+  },
+  {
+    "sobject": "CampaignMember",
+    "saveRefs": false,
+    "resolveRefs": true,
+    "files": [
+      "campaign-members.json"
+    ]
+  }
+]
+
+

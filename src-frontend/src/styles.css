@@ -1,0 +1,165 @@
+:root {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: #0b1829;
+  background: #f6f9fc;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0b4dff 0%, #7928ca 100%);
+  color: white;
+  padding: 3.5rem clamp(1.5rem, 4vw, 5rem);
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 700;
+}
+
+.hero p {
+  max-width: 640px;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  margin: 0;
+  opacity: 0.9;
+}
+
+.content {
+  flex: 1;
+  padding: clamp(1.5rem, 3vw, 3rem);
+}
+
+.campaign-grid {
+  display: grid;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.campaign-card {
+  background: white;
+  border-radius: 18px;
+  padding: 1.75rem;
+  box-shadow: 0 25px 45px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.campaign-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: #4a6074;
+  font-size: 0.95rem;
+}
+
+.pill {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-weight: 600;
+}
+
+.pill.status {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+}
+
+.pill.status[data-status="Planned"] {
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+.pill.status[data-status="In Progress"] {
+  background: #ecfdf3;
+  color: #166534;
+}
+
+.pill.status[data-status="Proposed"] {
+  background: #f5f3ff;
+  color: #5b21b6;
+}
+
+.campaign-description {
+  color: #1f2933;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.interest-cta {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.interest-cta button {
+  border: none;
+  background: #0f62fe;
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.interest-cta button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(15, 98, 254, 0.25);
+}
+
+.empty-state,
+.error-state {
+  max-width: 540px;
+  margin: 4rem auto;
+  text-align: center;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+}
+
+.error-state {
+  border-left: 6px solid #f87171;
+}
+
+.empty-state h2,
+.error-state h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.empty-state p,
+.error-state p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .campaign-card {
+    padding: 1.35rem;
+  }
+}
+
